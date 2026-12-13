@@ -1,0 +1,28 @@
+[package]
+name = "hypermouse"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Gestor ligero de sensibilidad y polling rate para Linux"
+license = "MIT"
+repository = "https://github.com/linux-optimizations/hypermouse"
+keywords = ["mouse", "touchpad", "gaming", "linux", "egui"]
+categories = ["gui", "hardware-support"]
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = [
+    "default_fonts",
+    "glow",
+    "wayland",
+    "x11",
+] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

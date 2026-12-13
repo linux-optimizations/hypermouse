@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=HyperMouse
+GenericName=Mouse and Touchpad Settings
+GenericName[es]=Configuración de ratón y touchpad
+Comment=Lightweight sensitivity and polling rate manager
+Comment[es]=Gestor ligero de sensibilidad y polling rate
+Exec=hypermouse
+Icon=input-mouse
+Terminal=false
+StartupNotify=true
+Categories=Settings;HardwareSettings;
+Keywords=mouse;touchpad;pointer;sensitivity;polling;ratón;touchpad;
